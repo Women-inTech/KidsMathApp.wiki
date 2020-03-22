@@ -18,10 +18,10 @@ KIDS
 * As a user I want to see my score
 * As a user I want to choose my character
 * As a user I want to be able to change the Theme of the screen
-* As a user I want to select the math operation
-* As a user I want to watch the timer running.
-* As a user I want to be able to finish before the timer
-* As a user I want to see my results after solving my math operations
+* 1 - As a user I want to select the math operation
+* 1 - As a user I want to watch the timer running.
+* 1 - As a user I want to be able to finish before the timer
+* 1 - As a user I want to see my results after solving my math operations
 * As a user I want a reward for my good job
 * As a user I want to see my improvements
 * As a user I want to be able to pause the game
