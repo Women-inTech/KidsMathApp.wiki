@@ -16,14 +16,14 @@ KIDS
 * As a user I want to login
 * As a user I want to choose a profile, change the avatar.
 * As a user I want to see my score
-* As a user I want to choose the operation
-* As user I want to choose my character
+* As a user I want to choose my character
 * As a user I want to be able to change the Theme of the screen
 * As a user I want to select the math operation
 * As a user I want to watch the timer running.
 * As a user I want to be able to finish before the timer
-* As a user I want to see my results after solving my math operation
+* As a user I want to see my results after solving my math operations
 * As a user I want a reward for my good job
 * As a user I want to see my improvements
 * As a user I want to be able to pause the game
 * As a user I want to compare my score with others
+* As a user I want to select a set of math operations that have been already solved.
