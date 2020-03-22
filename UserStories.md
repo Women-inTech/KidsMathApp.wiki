@@ -18,6 +18,7 @@ KIDS
 * As a user I want to be able to change the Theme of the screen
 * As a user I want to select the math operation
 * As a user I want to watch the timer running.
+* As a user I want to be able to finish before the timer
 * As a user I want to see my results after solving my math operation
 * As a user I want a reward for my good job
 * As a user I want to see my improvements
