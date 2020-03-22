@@ -22,4 +22,4 @@ KIDS
 * As a user I want a reward for my good job
 * As a user I want to see my improvements
 * As a user I want to be able to pause the game
-
+* As a user I want to compare my score with others
