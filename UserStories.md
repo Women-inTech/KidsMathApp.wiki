@@ -8,6 +8,9 @@ PARENT
 * As a user I want to select the level for each kid
 * As user I want to see the score of each kid. - See progress  ( time, and scores) 
 * As a user I want to be able to change the Theme of the screen
+* As a user I want to be able to enable/disable the timer
+* As a user I want to select how many operations to offer per timer
+* As a user I want to be able to select a default operations and timer according to my child grade
 
 KIDS
 * As a user I want to login
