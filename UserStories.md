@@ -6,7 +6,7 @@ PARENT
 * As a user I want to choose a profile, change the avatar.
 * As a user I want to add children accounts
 * As a user I want to select the level for each kid
-* As user I want to see the score of each kid
+* As user I want to see the score of each kid. - See progress  ( time, and scores) 
 * As a user I want to be able to change the Theme of the screen
 
 KIDS
